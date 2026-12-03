@@ -2,10 +2,10 @@
  "v": 1,
  "base": "https://raw.githubusercontent.com/lehoaian/se-hub/main/catalog/",
  "hub": {
-  "version": "",
-  "nro": "",
-  "sig": "",
-  "size": 0
+  "version": "1.0.0",
+  "nro": "https://github.com/lehoaian/se-hub/releases/download/v1.0.0/se-hub.nro",
+  "sig": "https://github.com/lehoaian/se-hub/releases/download/v1.0.0/se-hub.nro.sig",
+  "size": 9848077
  },
  "apps": [
   {
