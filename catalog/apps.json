@@ -1,0 +1,239 @@
+{
+ "v": 1,
+ "base": "https://raw.githubusercontent.com/lehoaian/se-hub/main/catalog/",
+ "hub": {
+  "version": "",
+  "nro": "",
+  "sig": "",
+  "size": 0
+ },
+ "apps": [
+  {
+   "id": "botw",
+   "name": "BotW SE",
+   "status": "released",
+   "desc": {
+    "vi": "Sửa Rupee, tim, vũ khí, ngựa, kho đồ Breath of the Wild",
+    "en": "Edit Rupees, hearts, weapons, horses and inventory in Breath of the Wild"
+   },
+   "path": "sdmc:/switch/botw-se.nro",
+   "titles": [
+    "01007EF00011E000",
+    "01087EF00011E000"
+   ],
+   "version": "0.6.17",
+   "nro": "https://github.com/lehoaian/botw-se/releases/download/v0.6.17/botw-se.nro",
+   "sig": "https://github.com/lehoaian/botw-se/releases/download/v0.6.17/botw-se.nro.sig",
+   "size": 12434597,
+   "icon": "img/botw/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/botw/1_vi.jpg",
+     "img/botw/2_vi.jpg",
+     "img/botw/3_vi.jpg",
+     "img/botw/4_vi.jpg"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "totk",
+   "name": "TotK SE",
+   "status": "released",
+   "desc": {
+    "vi": "Sửa Rupee, tim, vũ khí, vật liệu Tears of the Kingdom",
+    "en": "Edit Rupees, hearts, weapons and materials in Tears of the Kingdom"
+   },
+   "path": "sdmc:/switch/totk-se.nro",
+   "titles": [
+    "0100F2C0115B6000",
+    "0108F2C0115B6000"
+   ],
+   "version": "0.2.18",
+   "nro": "https://github.com/lehoaian/totk-se/releases/download/v0.2.18/totk-se.nro",
+   "sig": "https://github.com/lehoaian/totk-se/releases/download/v0.2.18/totk-se.nro.sig",
+   "size": 15507558,
+   "icon": "img/totk/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/totk/1_vi.jpg",
+     "img/totk/2_vi.jpg",
+     "img/totk/3_vi.jpg"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "d2r",
+   "name": "D2R SE",
+   "status": "released",
+   "desc": {
+    "vi": "Sửa nhân vật, kỹ năng và đồ Diablo II: Resurrected",
+    "en": "Edit characters, skills and items in Diablo II: Resurrected"
+   },
+   "path": "sdmc:/switch/d2r-se.nro",
+   "titles": [
+    "0100726014352000"
+   ],
+   "version": "0.5.5",
+   "nro": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.5/d2r-se.nro",
+   "sig": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.5/d2r-se.nro.sig",
+   "size": 11878260,
+   "icon": "img/d2r/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/d2r/1_vi.jpg",
+     "img/d2r/2_vi.jpg",
+     "img/d2r/3_vi.jpg"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "d3",
+   "name": "D3 SE",
+   "status": "soon",
+   "desc": {
+    "vi": "Sửa nhân vật, đồ và nguyên liệu Diablo III: Eternal Collection",
+    "en": "Edit characters, gear and materials in Diablo III: Eternal Collection"
+   },
+   "path": "sdmc:/switch/d3-se.nro",
+   "titles": [
+    "01001B300B9BE000"
+   ],
+   "version": "",
+   "nro": "",
+   "sig": "",
+   "size": 0,
+   "icon": "img/d3/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/d3/1_vi.jpg",
+     "img/d3/2_vi.jpg",
+     "img/d3/3_vi.jpg"
+    ],
+    "en": []
+   }
+  },
+  {
+   "id": "xc3",
+   "name": "XC3 SE",
+   "status": "soon",
+   "desc": {
+    "vi": "Sửa nhân vật, đồ và kỹ năng Xenoblade Chronicles 3",
+    "en": "Edit characters, items and skills in Xenoblade Chronicles 3"
+   },
+   "path": "sdmc:/switch/xc3-se.nro",
+   "titles": [
+    "010074F013262000"
+   ],
+   "version": "",
+   "nro": "",
+   "sig": "",
+   "size": 0,
+   "icon": "img/xc3/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/xc3/1_vi.jpg",
+     "img/xc3/2_vi.jpg",
+     "img/xc3/3_vi.jpg"
+    ],
+    "en": [
+     "img/xc3/1_en.jpg",
+     "img/xc3/2_en.jpg",
+     "img/xc3/3_en.jpg"
+    ]
+   }
+  },
+  {
+   "id": "p5r",
+   "name": "P5R SE",
+   "status": "soon",
+   "desc": {
+    "vi": "Sửa tiền, vật phẩm và nhân vật Persona 5 Royal",
+    "en": "Edit money, items and characters in Persona 5 Royal"
+   },
+   "path": "sdmc:/switch/p5r-se.nro",
+   "titles": [
+    "01005CA01580E000"
+   ],
+   "version": "",
+   "nro": "",
+   "sig": "",
+   "size": 0,
+   "icon": "img/p5r/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/p5r/1_vi.jpg",
+     "img/p5r/2_vi.jpg",
+     "img/p5r/3_vi.jpg"
+    ],
+    "en": [
+     "img/p5r/1_en.jpg",
+     "img/p5r/2_en.jpg",
+     "img/p5r/3_en.jpg"
+    ]
+   }
+  },
+  {
+   "id": "mhs2",
+   "name": "MHS2 SE",
+   "status": "soon",
+   "desc": {
+    "vi": "Sửa Zenny, vật phẩm, Monstie Monster Hunter Stories 2",
+    "en": "Edit Zenny, items and Monsties in Monster Hunter Stories 2"
+   },
+   "path": "sdmc:/switch/mhs2-se.nro",
+   "titles": [
+    "0100E21011446000"
+   ],
+   "version": "",
+   "nro": "",
+   "sig": "",
+   "size": 0,
+   "icon": "img/mhs2/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/mhs2/1_vi.jpg",
+     "img/mhs2/2_vi.jpg",
+     "img/mhs2/3_vi.jpg"
+    ],
+    "en": [
+     "img/mhs2/1_en.jpg",
+     "img/mhs2/2_en.jpg",
+     "img/mhs2/3_en.jpg"
+    ]
+   }
+  },
+  {
+   "id": "fe3h",
+   "name": "FE3H SE",
+   "status": "soon",
+   "desc": {
+    "vi": "Sửa vàng, vật phẩm và học trò Fire Emblem: Three Houses",
+    "en": "Edit gold, items and students in Fire Emblem: Three Houses"
+   },
+   "path": "sdmc:/switch/fe3h-se.nro",
+   "titles": [
+    "010055D009F78000"
+   ],
+   "version": "",
+   "nro": "",
+   "sig": "",
+   "size": 0,
+   "icon": "img/fe3h/icon.jpg",
+   "shots": {
+    "vi": [
+     "img/fe3h/1_vi.jpg",
+     "img/fe3h/2_vi.jpg",
+     "img/fe3h/3_vi.jpg"
+    ],
+    "en": [
+     "img/fe3h/1_en.jpg",
+     "img/fe3h/2_en.jpg",
+     "img/fe3h/3_en.jpg"
+    ]
+   }
+  }
+ ]
+}
