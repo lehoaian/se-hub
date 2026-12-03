@@ -17,7 +17,7 @@ DATA		:=	data
 INCLUDES	:=	include source
 ROMFS		:=	romfs
 
-APP_TITLE	:=	SE Hub
+APP_TITLE	:=	SE Hub - Save Editor
 APP_AUTHOR	:=	lehoaian
 APP_VERSION	:=	$(shell sed -n 's/^#define APP_VERSION "\(.*\)"/\1/p' $(TOPDIR)/source/app_config.h | tr -d '\r')
 
