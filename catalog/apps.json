@@ -92,7 +92,7 @@
   {
    "id": "d3",
    "name": "D3 SE",
-   "status": "soon",
+   "status": "released",
    "desc": {
     "vi": "Sửa nhân vật, đồ và nguyên liệu Diablo III: Eternal Collection",
     "en": "Edit characters, gear and materials in Diablo III: Eternal Collection"
@@ -101,10 +101,10 @@
    "titles": [
     "01001B300B9BE000"
    ],
-   "version": "",
-   "nro": "",
-   "sig": "",
-   "size": 0,
+   "version": "0.3.3",
+   "nro": "https://github.com/lehoaian/d3-se/releases/download/v0.3.3/d3-se.nro",
+   "sig": "https://github.com/lehoaian/d3-se/releases/download/v0.3.3/d3-se.nro.sig",
+   "size": 16881084,
    "icon": "img/d3/icon.jpg",
    "shots": {
     "vi": [
