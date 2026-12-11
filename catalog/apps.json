@@ -148,7 +148,7 @@
   {
    "id": "p5r",
    "name": "P5R SE",
-   "status": "soon",
+   "status": "released",
    "desc": {
     "vi": "Sửa tiền, vật phẩm và nhân vật Persona 5 Royal",
     "en": "Edit money, items and characters in Persona 5 Royal"
@@ -157,10 +157,10 @@
    "titles": [
     "01005CA01580E000"
    ],
-   "version": "",
-   "nro": "",
-   "sig": "",
-   "size": 0,
+   "version": "0.1.1",
+   "nro": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.1/p5r-se.nro",
+   "sig": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.1/p5r-se.nro.sig",
+   "size": 11239945,
    "icon": "img/p5r/icon.jpg",
    "shots": {
     "vi": [
