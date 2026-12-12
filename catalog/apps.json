@@ -127,10 +127,10 @@
    "titles": [
     "010074F013262000"
    ],
-   "version": "0.1.1",
-   "nro": "https://github.com/lehoaian/xc3-se/releases/download/v0.1.1/xc3-se.nro",
-   "sig": "https://github.com/lehoaian/xc3-se/releases/download/v0.1.1/xc3-se.nro.sig",
-   "size": 10989164,
+   "version": "0.1.2",
+   "nro": "https://github.com/lehoaian/xc3-se/releases/download/v0.1.2/xc3-se.nro",
+   "sig": "https://github.com/lehoaian/xc3-se/releases/download/v0.1.2/xc3-se.nro.sig",
+   "size": 10997356,
    "icon": "img/xc3/icon.jpg",
    "shots": {
     "vi": [
