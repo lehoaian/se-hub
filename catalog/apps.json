@@ -101,10 +101,10 @@
    "titles": [
     "01001B300B9BE000"
    ],
-   "version": "0.3.8",
-   "nro": "https://github.com/lehoaian/d3-se/releases/download/v0.3.8/d3-se.nro",
-   "sig": "https://github.com/lehoaian/d3-se/releases/download/v0.3.8/d3-se.nro.sig",
-   "size": 18502372,
+   "version": "0.3.9",
+   "nro": "https://github.com/lehoaian/d3-se/releases/download/v0.3.9/d3-se.nro",
+   "sig": "https://github.com/lehoaian/d3-se/releases/download/v0.3.9/d3-se.nro.sig",
+   "size": 18522852,
    "icon": "img/d3/icon.jpg",
    "shots": {
     "vi": [
