@@ -21,10 +21,10 @@
     "01007EF00011E000",
     "01087EF00011E000"
    ],
-   "version": "0.6.24",
-   "nro": "https://github.com/lehoaian/botw-se/releases/download/v0.6.24/botw-se.nro",
-   "sig": "https://github.com/lehoaian/botw-se/releases/download/v0.6.24/botw-se.nro.sig",
-   "size": 12561261,
+   "version": "0.6.25",
+   "nro": "https://github.com/lehoaian/botw-se/releases/download/v0.6.25/botw-se.nro",
+   "sig": "https://github.com/lehoaian/botw-se/releases/download/v0.6.25/botw-se.nro.sig",
+   "size": 12573725,
    "icon": "img/botw/icon.jpg",
    "shots": {
     "vi": [
