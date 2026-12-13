@@ -49,10 +49,10 @@
     "0100F2C0115B6000",
     "0108F2C0115B6000"
    ],
-   "version": "0.2.27",
-   "nro": "https://github.com/lehoaian/totk-se/releases/download/v0.2.27/totk-se.nro",
-   "sig": "https://github.com/lehoaian/totk-se/releases/download/v0.2.27/totk-se.nro.sig",
-   "size": 15662798,
+   "version": "0.2.28",
+   "nro": "https://github.com/lehoaian/totk-se/releases/download/v0.2.28/totk-se.nro",
+   "sig": "https://github.com/lehoaian/totk-se/releases/download/v0.2.28/totk-se.nro.sig",
+   "size": 15675262,
    "icon": "img/totk/icon.jpg",
    "shots": {
     "vi": [
