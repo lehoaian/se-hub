@@ -208,7 +208,7 @@
   {
    "id": "fe3h",
    "name": "FE3H SE",
-   "status": "soon",
+   "status": "released",
    "desc": {
     "vi": "Sửa vàng, vật phẩm và học trò Fire Emblem: Three Houses",
     "en": "Edit gold, items and students in Fire Emblem: Three Houses"
@@ -217,10 +217,10 @@
    "titles": [
     "010055D009F78000"
    ],
-   "version": "",
-   "nro": "",
-   "sig": "",
-   "size": 0,
+   "version": "0.2.1",
+   "nro": "https://github.com/lehoaian/fe3h-se/releases/download/v0.2.1/fe3h-se.nro",
+   "sig": "https://github.com/lehoaian/fe3h-se/releases/download/v0.2.1/fe3h-se.nro.sig",
+   "size": 13492554,
    "icon": "img/fe3h/icon.jpg",
    "shots": {
     "vi": [
