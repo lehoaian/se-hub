@@ -187,10 +187,10 @@
    "titles": [
     "0100E21011446000"
    ],
-   "version": "0.2.3",
-   "nro": "https://github.com/lehoaian/mhs2-se/releases/download/v0.2.3/mhs2-se.nro",
-   "sig": "https://github.com/lehoaian/mhs2-se/releases/download/v0.2.3/mhs2-se.nro.sig",
-   "size": 14191720,
+   "version": "0.2.4",
+   "nro": "https://github.com/lehoaian/mhs2-se/releases/download/v0.2.4/mhs2-se.nro",
+   "sig": "https://github.com/lehoaian/mhs2-se/releases/download/v0.2.4/mhs2-se.nro.sig",
+   "size": 14199912,
    "icon": "img/mhs2/icon.jpg",
    "shots": {
     "vi": [
