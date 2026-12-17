@@ -157,10 +157,10 @@
    "titles": [
     "01005CA01580E000"
    ],
-   "version": "0.1.4",
-   "nro": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.4/p5r-se.nro",
-   "sig": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.4/p5r-se.nro.sig",
-   "size": 11256505,
+   "version": "0.1.5",
+   "nro": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.5/p5r-se.nro",
+   "sig": "https://github.com/lehoaian/p5r-se/releases/download/v0.1.5/p5r-se.nro.sig",
+   "size": 11285085,
    "icon": "img/p5r/icon.jpg",
    "shots": {
     "vi": [
