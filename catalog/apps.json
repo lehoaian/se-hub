@@ -75,10 +75,10 @@
    "titles": [
     "0100726014352000"
    ],
-   "version": "0.5.24",
-   "nro": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.24/d2r-se.nro",
-   "sig": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.24/d2r-se.nro.sig",
-   "size": 12632560,
+   "version": "0.5.25",
+   "nro": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.25/d2r-se.nro",
+   "sig": "https://github.com/lehoaian/d2r-se/releases/download/v0.5.25/d2r-se.nro.sig",
+   "size": 12678364,
    "icon": "img/d2r/icon.jpg",
    "shots": {
     "vi": [
